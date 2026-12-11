@@ -1141,7 +1141,8 @@
       "logo",
       "rfq",
       "triggercell",
-      "trading"
+      "trading",
+      "company"
     ],
     "similar": ["stream"]
   },
@@ -1432,9 +1433,10 @@
       "ssl",
       "data",
       "access",
-      "pass"
+      "pass",
+      "lock"
     ],
-    "similar": ["key-outline"]
+    "similar": ["key-outline", "lock-outline"]
   },
   "link": {
     "searchTerms": ["link", "chain", "web", "share", "connection"],
