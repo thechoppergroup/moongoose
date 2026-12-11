@@ -142,7 +142,7 @@ export default [
 'division',
 'document',
 'dots-grid',
-'download-outline',
+'download-circle-outline',
 'drag-up',
 'drag',
 'dropbox',
