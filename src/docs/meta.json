@@ -369,6 +369,10 @@
     "searchTerms": ["archive"],
     "similar": ["archive"]
   },
+  "arrow-collapse-all": {
+    "searchTerms": ["collapse", "expand", "arrow", "close", "sidebar", "menu"],
+    "similar": ["arrow-collapse-all"]
+  },
   "arrow-down": {
     "searchTerms": ["arrow", "down", "move", "navigate", "direction"],
     "similar": ["arrow-down"]
@@ -633,6 +637,17 @@
     "searchTerms": ["check", "check all", "select", "mark", "read", "done"],
     "similar": ["check", "checkbox", "checklist", "check-all"]
   },
+  "check-underline": {
+    "searchTerms": [
+      "check",
+      "confirm",
+      "done",
+      "underline",
+      "checkmark",
+      "checkbox"
+    ],
+    "similar": ["check-underline"]
+  },
   "checkbox-intermediate": {
     "searchTerms": [
       "box",
@@ -894,8 +909,8 @@
     "searchTerms": ["dots", "grid", "dots-grid", "grid-dots"],
     "similar": ["ellipsis"]
   },
-  "download-outline": {
-    "searchTerms": ["download", "save", "file"],
+  "download-circle-outline": {
+    "searchTerms": ["download", "save", "file", "firmware", "update", "upload"],
     "similar": ["android-download", "upload", "save"]
   },
   "drag": {
@@ -937,6 +952,10 @@
   "email": {
     "searchTerms": ["email", "mail", "junk", "folder"],
     "similar": ["scout-external-email", "junk-email", "android-folder"]
+  },
+  "eraser": {
+    "searchTerms": ["eraser", "clear", "cancel", "remove", "undo", "erase"],
+    "similar": ["eraser"]
   },
   "exit-to-app": {
     "searchTerms": ["exit", "exit-to-app"],
@@ -1171,6 +1190,22 @@
     "searchTerms": ["wave", "hand"],
     "similar": ["hang-waving"]
   },
+  "hand-front-left-outline": {
+    "searchTerms": [
+      "hand",
+      "left",
+      "stop",
+      "deny",
+      "block",
+      "permission",
+      "access",
+      "security",
+      "attention",
+      "alert",
+      "warning"
+    ],
+    "similar": ["hand-front-left-outline"]
+  },
   "hand-waving": {
     "searchTerms": ["wave", "hand"],
     "similar": ["hang-waving"]
@@ -1220,6 +1255,21 @@
   "id": {
     "searchTerms": ["profile", "input", "form", "id", "number"],
     "similar": ["form-textbox"]
+  },
+  "information-outline": {
+    "searchTerms": [
+      "information",
+      "info",
+      "detail",
+      "description",
+      "explanation",
+      "term",
+      "alert",
+      "attention",
+      "warning",
+      "tip"
+    ],
+    "similar": ["information-outline"]
   },
   "invoice-edit-outline": {
     "searchTerms": ["invoice", "report", "survey", "receipt"],
@@ -1370,6 +1420,22 @@
     "searchTerms": ["junk", "email", "mail", "folder"],
     "similar": ["email", "android-folder"]
   },
+  "key-outline": {
+    "searchTerms": [
+      "key",
+      "password",
+      "passkey",
+      "security",
+      "api",
+      "code",
+      "encryption",
+      "ssl",
+      "data",
+      "access",
+      "pass"
+    ],
+    "similar": ["key-outline"]
+  },
   "link": {
     "searchTerms": ["link", "chain", "web", "share", "connection"],
     "similar": ["paperclip", "disconnected"]
@@ -1433,6 +1499,37 @@
   "log-out": {
     "searchTerms": ["logout", "sign", "out", "off"],
     "similar": ["log-in"]
+  },
+  "logo-box": {
+    "searchTerms": [
+      "box",
+      "platform",
+      "cloud",
+      "secure",
+      "storage",
+      "share",
+      "file",
+      "online",
+      "remote",
+      "logo",
+      "company"
+    ],
+    "similar": ["logo-box"]
+  },
+  "logo-everlaw": {
+    "searchTerms": [
+      "everlaw",
+      "logo",
+      "legal",
+      "platform",
+      "litigation",
+      "law",
+      "ediscovery",
+      "firm",
+      "cloud",
+      "company"
+    ],
+    "similar": ["logo-everlaw"]
   },
   "loop": {
     "searchTerms": [
@@ -1559,6 +1656,30 @@
   "menu-right-arrow": {
     "searchTerms": ["menu", "dropdown", "option", "chat", "expand", "textbox"],
     "similar": ["menu-right-arrow"]
+  },
+  "message-alert-outline": {
+    "searchTerms": [
+      "message",
+      "alert",
+      "warning",
+      "notification",
+      "chat",
+      "attention",
+      "info"
+    ],
+    "similar": ["message-alert-outline"]
+  },
+  "message-text-outline": {
+    "searchTerms": [
+      "message",
+      "text",
+      "send",
+      "chat",
+      "info",
+      "content",
+      "conversation"
+    ],
+    "similar": ["message-text-outline"]
   },
   "microphone": {
     "searchTerms": ["microphone", "audio", "silence", "speak", "talk", "voice"],
@@ -2029,7 +2150,21 @@
   },
   "play-circle-outline": {
     "searchTerms": ["play", "continue", "start", "sound", "music", "volume"],
-    "similar": ["play", "stop", "pause"]
+    "similar": ["play", "stop", "pause", "play-outline"]
+  },
+  "play-outline": {
+    "searchTerms": [
+      "play",
+      "media",
+      "sound",
+      "music",
+      "ringtone",
+      "notification",
+      "stop",
+      "start",
+      "continue"
+    ],
+    "similar": ["play-outline", "play-circle-outline"]
   },
   "plus": {
     "searchTerms": ["plus", "circle", "shape", "add", "increase"],
@@ -2679,7 +2814,22 @@
       "share",
       "cloud"
     ],
-    "similar": ["upload-circled", "upload"]
+    "similar": ["upload-circled", "upload", "tray-arrow-down"]
+  },
+  "tray-arrow-down": {
+    "searchTerms": [
+      "arrow",
+      "tray",
+      "download",
+      "down",
+      "save",
+      "file",
+      "export",
+      "attachment",
+      "share",
+      "cloud"
+    ],
+    "similar": ["tray-arrow-down", "tray-arrow-up"]
   },
   "trophy-outline": {
     "searchTerms": ["trophy", "award"],
@@ -2720,6 +2870,32 @@
       "arrow-down-c",
       "upload-file"
     ]
+  },
+  "view-grid-outline": {
+    "searchTerms": [
+      "grid",
+      "view",
+      "list",
+      "table",
+      "layout",
+      "dashboard",
+      "customize",
+      "display",
+      "box"
+    ],
+    "similar": ["view-grid-outline"]
+  },
+  "video-outline": {
+    "searchTerms": [
+      "video",
+      "meeting",
+      "call",
+      "conference",
+      "record",
+      "media",
+      "presentation"
+    ],
+    "similar": ["video-outline"]
   },
   "volume-high": {
     "searchTerms": ["volume", "sound", "audio", "alert"],
