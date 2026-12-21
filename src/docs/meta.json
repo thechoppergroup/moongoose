@@ -246,7 +246,7 @@
       "upload-circled",
       "upload",
       "save",
-      "download-outline"
+      "tray-arrow-down"
     ]
   },
   "android-favorite": {
@@ -803,7 +803,7 @@
       "android-download",
       "upload-circled",
       "upload",
-      "download-outline"
+      "tray-arrow-down"
     ]
   },
   "cloud-check-outline": {
@@ -819,7 +819,7 @@
   },
   "cloud-download-outline": {
     "searchTerms": ["cloud", "download", "save", "file"],
-    "similar": ["android-download", "download-outline", "upload", "save"]
+    "similar": ["android-download", "tray-arrow-down", "upload", "save"]
   },
   "cloud-remove-outline": {
     "searchTerms": ["cloud", "offline", "connection", "sync", "internet"],
@@ -1129,6 +1129,10 @@
     "searchTerms": ["formula", "function", "equation", "math", "calculation"],
     "similar": ["formula", "add", "report-outline"]
   },
+  "gauge": {
+    "searchTerms": ["gauge", "meter", "speed", "limit", "wip", "capacity", "dial", "performance"],
+    "similar": ["gauge", "dashboard-outline"]
+  },
   "gear-a": {
     "searchTerms": ["setting", "menu", "more", "ellipsis", "navicon", "option"],
     "similar": ["ellipsis", "navicon", "grid", "option"]
@@ -1305,6 +1309,10 @@
       "media-word"
     ]
   },
+  "image-outline": {
+    "searchTerms": ["image", "picture", "photo", "cover", "media", "outline"],
+    "similar": ["image-outline", "image", "media-image"]
+  },
   "images": {
     "searchTerms": ["image", "media", "picture", "photo", "file"],
     "similar": [
@@ -1437,6 +1445,10 @@
       "lock"
     ],
     "similar": ["key-outline", "lock-outline"]
+  },
+  "keyboard-outline": {
+    "searchTerms": ["keyboard", "shortcuts", "keys", "typing", "hotkeys", "input"],
+    "similar": ["keyboard-outline"]
   },
   "link": {
     "searchTerms": ["link", "chain", "web", "share", "connection"],
@@ -2873,6 +2885,18 @@
       "upload-file"
     ]
   },
+  "view-column-outline": {
+    "searchTerms": ["view", "columns", "kanban", "board", "layout", "lanes"],
+    "similar": ["view-column-outline", "view-sequential-outline", "view-grid-outline"]
+  },
+  "view-comfy-outline": {
+    "searchTerms": ["view", "comfortable", "density", "spacious", "grid", "layout"],
+    "similar": ["view-comfy-outline", "view-compact-outline"]
+  },
+  "view-compact-outline": {
+    "searchTerms": ["view", "compact", "density", "dense", "condensed", "layout"],
+    "similar": ["view-compact-outline", "view-comfy-outline"]
+  },
   "view-grid-outline": {
     "searchTerms": [
       "grid",
@@ -2886,6 +2910,10 @@
       "box"
     ],
     "similar": ["view-grid-outline"]
+  },
+  "view-sequential-outline": {
+    "searchTerms": ["view", "rows", "swimlanes", "lanes", "list", "layout"],
+    "similar": ["view-sequential-outline", "view-column-outline"]
   },
   "video-outline": {
     "searchTerms": [

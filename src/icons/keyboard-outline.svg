@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <path id="keyboard-outline" d="M96 116a40 40 0 0 0-40 40v200a40 40 0 0 0 40 40h320a40 40 0 0 0 40-40V156a40 40 0 0 0-40-40zm0 40h320v200H96zm20 20v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm-240 60v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm60 0v40h40v-40zm-180 60v40h160v-40z"/>
+</svg>

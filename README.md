@@ -30,6 +30,24 @@ becomes the control's accessible name. (Labeling the control itself works too.)
 - Commit changes to GitHub
 - Reinstall Moongoose to your project
 
+## Icons from Material Design Icons
+
+Some icons are glyphs from [Material Design Icons](https://pictogrammers.com/library/mdi/)
+(`@mdi/svg`, Apache-2.0), keeping their MDI names, rescaled to the 512 grid: the glyph's longest
+side spans 400 units, centered (56-unit margin).
+
+Added for the kanban board views, from `@mdi/svg` 7.4.47:
+
+| Moongoose name | MDI source | Use |
+| --- | --- | --- |
+| `view-column-outline` | `view-column-outline` | Board / columns view |
+| `view-sequential-outline` | `view-sequential-outline` | Rows / swimlanes view |
+| `view-compact-outline` | `view-compact-outline` | Compact density |
+| `view-comfy-outline` | `view-comfy-outline` | Comfortable density |
+| `keyboard-outline` | `keyboard-outline` | Keyboard shortcuts |
+| `gauge` | `gauge` | Work-in-progress limit |
+| `image-outline` | `image-outline` | Card cover (outline; `image` is filled) |
+
 ## Notes
 
 - `scripts/resize-svg.js` is used to format the SVG files for consistency
