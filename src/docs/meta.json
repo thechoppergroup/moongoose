@@ -849,6 +849,10 @@
     "searchTerms": ["company", "building"],
     "similar": ["division", "ios-people"]
   },
+  "contrast": {
+    "searchTerms": ["contrast", "theme", "system", "auto", "light", "dark", "mode", "half"],
+    "similar": ["sun", "moon"]
+  },
   "crown": {
     "searchTerms": ["crown", "moderator", "admin", "incharge"],
     "similar": ["company", "ios-people"]
@@ -1784,6 +1788,10 @@
     "searchTerms": ["monitor", "screen", "TV"],
     "similar": ["easel"]
   },
+  "moon": {
+    "searchTerms": ["moon", "dark", "theme", "night", "mode", "weather"],
+    "similar": ["sun", "contrast"]
+  },
   "move-horizontal": {
     "searchTerms": [
       "swap",
@@ -2690,6 +2698,10 @@
   "sub-task": {
     "searchTerms": ["sub-task", "task", "agenda", "project", "to-do"],
     "similar": ["sub-task", "task", "stream"]
+  },
+  "sun": {
+    "searchTerms": ["sun", "light", "theme", "day", "bright", "weather", "mode"],
+    "similar": ["moon", "contrast", "ios-lightbulb-outline"]
   },
   "survey": {
     "searchTerms": ["survey", "clipboard", "feedback"],

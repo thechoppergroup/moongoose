@@ -48,6 +48,16 @@ Added for the kanban board views, from `@mdi/svg` 7.4.47:
 | `gauge` | `gauge` | Work-in-progress limit |
 | `image-outline` | `image-outline` | Card cover (outline; `image` is filled) |
 
+## Theme icons
+
+Drawn for this set on the 512 grid (not from MDI), for light/dark/system theme switches:
+
+| Moongoose name | Use |
+| --- | --- |
+| `sun` | Light theme |
+| `moon` | Dark theme |
+| `contrast` | Follow the system theme (a half-filled circle) |
+
 ## Notes
 
 - `scripts/resize-svg.js` is used to format the SVG files for consistency
